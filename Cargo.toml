@@ -1,0 +1,17 @@
+[package]
+name = "scan_engine"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "scan_engine"
+crate-type = ["cdylib"]
+
+[package.metadata.maturin]
+name = "scan_engine"
+
+[dependencies]
+pyo3 = { version = "=0.23.3", features = ["extension-module"] }
+sha2 = "=0.10.8"
+hex = "=0.4.3"
+md5 = "=0.7.0"
