@@ -1,1 +1,1 @@
-Das ist eine sichere Datei fuer mein MIT Antivirus-Projekt.
+Das ist eine sichere Datei fuer mein Antivirus-Projekt.
