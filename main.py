@@ -4,7 +4,6 @@ from pathlib import Path
 from datetime import datetime
 import scan_engine  # type: ignore
 
-# Pfade sauber definieren
 BASE_DIR = Path(__file__).resolve().parent
 SCAN_TARGET = BASE_DIR / "test_folder"
 QUARANTINE_DIR = BASE_DIR / "quarantine"
